@@ -1,0 +1,28 @@
+# Generated Xcode project (regenerated via xcodegen from project.yml)
+*.xcodeproj
+*.xcworkspace
+
+# Xcode build artifacts
+DerivedData/
+build/
+*.dSYM
+*.xcuserstate
+xcuserdata/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+
+# Swift Package Manager
+.swiftpm/
+Package.resolved
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Local secrets (real backend URL etc.)
+Sources/Secrets.plist
